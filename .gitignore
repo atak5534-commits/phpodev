@@ -1,0 +1,12 @@
+# System / IDE
+.gemini/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archive files
+*.zip
+*.rar
+*.tar.gz
+*.7z
